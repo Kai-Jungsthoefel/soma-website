@@ -7,7 +7,7 @@
   "summary": "From installing SOMA to a finished, changeable 3D model, designed by describing it to SOMA AI in plain words.",
   "topic": "basics",
   "published": "2026-11-18",
-  "modified": "2026-11-25",
+  "modified": "2026-12-16",
   "about": [
     "Computer-aided design",
     "Artificial intelligence",
@@ -50,7 +50,7 @@
       "title": "Install SOMA and start a new model",
       "text": [
         "Download SOMA from somacad.app. The download page picks the right package for your system: an installer or a portable ZIP for Windows, a disk image for macOS and an AppImage for Linux.",
-        "The packages are not signed yet. On Windows, SmartScreen warns once on the first start: click More info, then Run anyway. On macOS, open the app the first time with right-click, Open.",
+        "The packages are not signed yet. On Windows, SmartScreen warns once on the first start: click More info, then Run anyway. On macOS, the first start is blocked: open System Settings, Privacy & Security, and click Open Anyway at the bottom (on macOS 14 and earlier, right-click the app and choose Open).",
         "The start page lists your recent models with a preview. If you are new, Start tutorial walks you through the window in twelve steps. Otherwise click New model: in the middle is the 3D view, on the right SOMA AI, and on the left the sidebar."
       ],
       "prompt": null,
