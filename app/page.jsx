@@ -40,7 +40,7 @@ export default function Home() {
   preload('/images/showcase-cover.jpg', { as: 'image', fetchPriority: 'high' });
   const start = GUIDES.find(g => g.topic === 'basics' && g.cover);
   // All project guides: the home page is the strongest page, every guide should get a link from it
-  const makes = GUIDES.filter(g => g.cover && g.topic !== 'basics');
+  const makes = GUIDES.filter(g => g.cover && !['basics', 'compare'].includes(g.topic));
   const voices = community.projects.filter(p => p.quote).slice(0, 3);
   const projects = community.projects.slice(0, 4);
   const proof = [
@@ -134,7 +134,7 @@ export default function Home() {
           {voices.length > 0 && <div className="voices">
             {voices.map(p => <figure key={p.id}>
               <blockquote><p>“{p.quote}”</p></blockquote>
-              <figcaption>{p.maker.name}, about the {p.title.toLowerCase()}</figcaption>
+              <figcaption>{p.maker.name}, about the {p.title[0].toLowerCase() + p.title.slice(1)}</figcaption>
             </figure>)}
           </div>}
         </div>

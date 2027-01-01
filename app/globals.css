@@ -351,6 +351,16 @@ em { font-style: normal; color: var(--tx); }
 .guide-table th, .guide-table td { vertical-align: top; padding: 10px 14px 10px 0; }
 .guide-table thead th { color: var(--tx3); font-weight: 500; font-size: 13px; }
 .guide-table tbody th { color: var(--tx); font-weight: 500; width: 20%; }
+.compare-table table { width: 100%; }
+/* On a phone both products side by side, the feature as a line above them, instead of scrolling sideways */
+@media (max-width: 760px) {
+  .compare-table table { min-width: 0; }
+  .compare-table tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 14px; border-top: 1px solid var(--line); }
+  .compare-table th, .compare-table td { border-top: 0; padding: 4px 0 12px; width: auto !important; }
+  .compare-table tbody th { grid-column: 1 / -1; padding: 12px 0 0; }
+  .compare-table thead th { padding: 10px 0; }
+  .compare-table thead th:first-child { display: none; }
+}
 .guide figure { margin: 24px 0 0; }
 .guide .yt { margin: 20px 0 8px; }
 .guide figcaption { margin-top: 8px; color: var(--tx3); font-size: 14px; }

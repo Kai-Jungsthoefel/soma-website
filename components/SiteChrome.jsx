@@ -59,7 +59,7 @@ export function Footer() {
       </div>
       <div className="footer-links">
         <div><h3>Product</h3><Link href="/#features">Features</Link><Link href="/models/" prefetch={false}>Example models</Link><Link href="/download/" prefetch={false}>Download</Link></div>
-        <div><h3>Learn</h3><Link href="/guides/" prefetch={false}>Guides</Link><Link href="/docs/" prefetch={false}>User guide</Link><Link href="/#faq">Questions</Link></div>
+        <div><h3>Learn</h3><Link href="/guides/" prefetch={false}>Guides</Link><Link href="/docs/" prefetch={false}>User guide</Link><Link href="/#faq">Questions</Link><Link href="/guides/claude-3d-builds-alternative/" prefetch={false}>SOMA vs. Claude 3D Builds</Link></div>
         <div><h3>Community</h3><Link href="/community/" prefetch={false}>Projects</Link><a href={`${REPO_URL}/discussions`}>Discussions</a><a href={`${REPO_URL}/issues/new/choose`}>Report an issue</a></div>
         <div><h3>Project</h3><a href={REPO_URL}>Source code</a><a href={`${REPO_URL}/releases`}>Releases</a><a href={`${REPO_URL}/blob/main/CHANGELOG.md`}>Changelog</a></div>
         <div><h3>Legal</h3><Link href="/imprint/" prefetch={false}>Imprint</Link><Link href="/privacy/" prefetch={false}>Privacy</Link></div>

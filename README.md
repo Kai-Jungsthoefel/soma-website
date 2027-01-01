@@ -2,7 +2,7 @@
 
 Website for [SOMA](https://github.com/Kai-Jungsthoefel/SOMA), built with Next.js as a fully static site (`out/`). Based on a template by [OBJIFY-DEV](https://github.com/OBJIFY-DEV/SOMA_Website).
 
-Pages: Home (hero with the showcase video and its credits, what is SOMA, 3D showcase, features, how it works, questions), Download (all releases and files), Models (the showcase with a text entry per model), Docs (the app's user guide) and guides under `/guides/` for people who search for the topic, not for SOMA (list in `lib/guides.js`, frame with author, questions and structured data in `components/GuidePage.jsx`; dates in the page and in the list). For AI assistants `/llms.txt` (overview, facts, questions, links) and `/llms-full.txt` (plus features, models and the whole guide), following llmstxt.org.
+Pages: Home (hero with the showcase video and its credits, what is SOMA, 3D showcase, features, how it works, questions), Download (all releases and files), Models (the showcase with a text entry per model), Docs (the app's user guide) and guides under `/guides/` for people who search for the topic, not for SOMA (list in `lib/guides.js`, frame with author, questions and structured data in `components/GuidePage.jsx`; dates in the page and in the list). One of them compares SOMA with Claude 3D Builds (`/guides/claude-3d-builds-alternative/`): its facts come only from Anthropic's pages, with the date they were read, so check them again from time to time. For AI assistants `/llms.txt` (overview, facts, questions, links) and `/llms-full.txt` (plus features, models and the whole guide), following llmstxt.org.
 
 ## Development
 
