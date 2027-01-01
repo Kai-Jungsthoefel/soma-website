@@ -65,31 +65,39 @@
       "permission_note": "\"You are welcome to use that example too.\" (lobonz in discussion #2, 2026-11-16)"
     },
     {
-      "id": "floor-brake",
-      "title": "Servo-driven floor brake",
+      "id": "led-enclosure",
+      "title": "Wall box for an LED controller",
       "maker": {
-        "name": "lobonz",
-        "url": "https://github.com/lobonz"
+        "name": "xxlbug",
+        "url": "https://github.com/xxlbug"
       },
       "source": {
         "label": "GitHub discussion",
-        "url": "https://github.com/Kai-Jungsthoefel/SOMA/discussions/2"
+        "url": "https://github.com/Kai-Jungsthoefel/SOMA/discussions/2#discussioncomment-20160238"
       },
-      "topic": "Mechanisms",
-      "summary": "A floor brake driven by a servo, designed from a photo of a foot-operated brake, a drawing of the servo and a description. An industrial designer with over 25 years of CAD used the geometry as the head start for a 3D printed version.",
-      "quote": "I did not realize how new the software was and amazed with results.",
+      "topic": "Electronics",
+      "summary": "A 3D printed case for the LED controller in a living room, designed with Claude Code by someone with very little CAD experience. Clamps hold the cables on both ends, and a smaller test version came first to try the measurements and the clamps.",
+      "quote": "I have lived with the controller just hanging by the cables on the wall for nearly a year since I dont know cad design well enough. Your software has changed that!",
       "images": [
         {
-          "src": "/images/community/floor-brake/model.webp",
-          "alt": "Floor brake with servo, linkage and foot pad in SOMA"
+          "src": "/images/community/led-enclosure/closed.webp",
+          "alt": "The printed black case with vents, closed, on a wooden wall"
         },
         {
-          "src": "/images/community/floor-brake/soma-vs-final.webp",
-          "alt": "The model from SOMA next to the version reworked for 3D printing"
+          "src": "/images/community/led-enclosure/open.webp",
+          "alt": "The case without its lid: the LED controller, its wires and two cable clamps"
+        },
+        {
+          "src": "/images/community/led-enclosure/model.webp",
+          "alt": "The model in SOMA with the controller and its antenna shown see-through"
+        },
+        {
+          "src": "/images/community/led-enclosure/test-print.webp",
+          "alt": "The smaller test version on the print bed in the slicer"
         }
       ],
       "permission": "given",
-      "permission_note": "OK to show it confirmed by the maintainer on 2026-11-22 (lobonz)."
+      "permission_note": "\"Hi, thats ok for me :)\" (xxlbug in discussion #2, 2026-12-30, asked for the pictures and a short quote)"
     },
     {
       "id": "slot-machine",
@@ -117,6 +125,56 @@
       ],
       "permission": "given",
       "permission_note": "\"Hey, sure, feel free :)\" (LRondMcBong in discussion #2, 2026-11-19)"
+    },
+    {
+      "id": "floor-brake",
+      "title": "Servo-driven floor brake",
+      "maker": {
+        "name": "lobonz",
+        "url": "https://github.com/lobonz"
+      },
+      "source": {
+        "label": "GitHub discussion",
+        "url": "https://github.com/Kai-Jungsthoefel/SOMA/discussions/2"
+      },
+      "topic": "Mechanisms",
+      "summary": "A floor brake driven by a servo, designed from a photo of a foot-operated brake, a drawing of the servo and a description. An industrial designer with over 25 years of CAD used the geometry as the head start for a 3D printed version.",
+      "quote": "I did not realize how new the software was and amazed with results.",
+      "images": [
+        {
+          "src": "/images/community/floor-brake/model.webp",
+          "alt": "Floor brake with servo, linkage and foot pad in SOMA"
+        },
+        {
+          "src": "/images/community/floor-brake/soma-vs-final.webp",
+          "alt": "The model from SOMA next to the version reworked for 3D printing"
+        }
+      ],
+      "permission": "given",
+      "permission_note": "OK to show it confirmed by the maintainer on 2026-11-22 (lobonz)."
+    },
+    {
+      "id": "smeaton-windmill",
+      "title": "John Smeaton's windmill test rig from 1760",
+      "maker": {
+        "name": "twixster64",
+        "url": "https://github.com/twixster64"
+      },
+      "source": {
+        "label": "GitHub discussion",
+        "url": "https://github.com/Kai-Jungsthoefel/SOMA/discussions/2#discussioncomment-20288902"
+      },
+      "topic": "History of technology",
+      "summary": "The device John Smeaton used to compare windmill sails, rebuilt from his 1760 text and a drawing. Pulling the rope swings the arm through the air like wind, the sails turn and lift weights: the higher they go, the more power. An animation shows how it works.",
+      "quote": "Altogether, this was about 3 hours of work from start to finish.",
+      "images": [
+        {
+          "src": "/images/community/smeaton-windmill/model.webp",
+          "alt": "Wooden test rig with a long arm on a frame, four sails at its end, pulleys, ropes and a pendulum"
+        }
+      ],
+      "permission": "given",
+      "permission_note": "\"Yes, sharing this is fine.\" (twixster64 in discussion #2, 2026-12-10)"
     },
     {
       "id": "watch",
@@ -168,16 +226,12 @@
       "id": "drone-adapter",
       "title": "Tripod adapter for the DJI RC Plus 2",
       "maker": {
-        "name": "u/Advanced-Gap7271",
-        "url": "https://www.reddit.com/user/Advanced-Gap7271/"
+        "name": "a SOMA user"
       },
-      "source": {
-        "label": "Reddit, r/ClaudeCode",
-        "url": "https://www.reddit.com/r/ClaudeCode/comments/1x6bdwa/made_an_app_where_an_ai_agent_does_the_cad_for_me/19rklxn0wd1ts/"
-      },
+      "source": null,
       "topic": "3D printing",
       "summary": "A 3D printed adapter that holds the DJI RC Plus 2 drone controller on a tripod during mapping flights, designed around a 3D scan of the controller and refined from a first draft to the printed part. It is free to download as 3MF and STEP under CC BY 4.0.",
-      "quote": "Opus 5.5 understood my intent and with some help figured out how to design around the 3d model.",
+      "quote": null,
       "images": [
         {
           "src": "/images/community/drone-adapter/mounted-front-left.webp",
@@ -199,7 +253,7 @@
       },
       "license": "CC BY 4.0",
       "image_credit": "Photos: Alos Engineering, CC BY 4.0.",
-      "permission_note": "OK from u/Advanced-Gap7271 on Reddit, 2026-11-18. Photos and files published by Alos Engineering under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit to Alos."
+      "permission_note": "OK from the maker, 2026-11-18. Not named at the maker's request: no username, no link to the post, no quote. Photos and files published by Alos Engineering under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit to Alos."
     },
     {
       "id": "scara-arm",
@@ -245,6 +299,39 @@
       ],
       "permission": "given",
       "permission_note": "Posted by the maker as a reply with two screenshots under a LinkedIn post about SOMA 1.0 (2026-11-24). OK to show it confirmed by the maintainer on 2026-11-25 (Ravi Chemudugunta)."
+    },
+    {
+      "id": "inclinometer",
+      "title": "Magnetic case for a workshop angle gauge",
+      "maker": {
+        "name": "RomelTorres",
+        "url": "https://github.com/RomelTorres"
+      },
+      "source": {
+        "label": "GitHub repository",
+        "url": "https://github.com/RomelTorres/inclinometer"
+      },
+      "topic": "3D printing",
+      "summary": "A square 3D printed case that turns an M5Stack StickS3 into a digital angle gauge for woodworking. All four edges are flat reference faces with two magnets each, so the gauge sticks to a saw blade on any side, and printed plungers keep both side buttons usable.",
+      "quote": "Instead of buying another one, I built my own on a StickS3 I had. I wrote the firmware with Claude and designed the magnetic enclosure in SOMA.",
+      "images": [
+        {
+          "src": "/images/community/inclinometer/iso.webp",
+          "alt": "Blue square case with round magnets in its edges, the StickS3 inside shown see-through in orange"
+        },
+        {
+          "src": "/images/community/inclinometer/views.webp",
+          "alt": "Six views of the case: front with the screen window, back plate, both sides, top and bottom"
+        }
+      ],
+      "permission": "license",
+      "more": {
+        "label": "Print files and parts list",
+        "url": "https://github.com/RomelTorres/inclinometer/tree/main/hardware/enclosure"
+      },
+      "license": "MIT",
+      "image_credit": "Images: Copyright (c) 2026 Romel Torres, MIT License.",
+      "permission_note": "Images from the repository's docs/images, published under the MIT License by the author (LICENSE: Copyright (c) 2026 Romel Torres). The quote is from the README."
     }
   ]
 }

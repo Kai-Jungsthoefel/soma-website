@@ -28,7 +28,7 @@ export default function Community() {
       <section className="wrap page-intro">
         <p className="kicker">Community</p>
         <h1>What people design with SOMA</h1>
-        <p>From a historic sailboat to a bench made of sheet metal: projects that people designed with SOMA and shared online. Each one links to where its maker posted it, in their own words.</p>
+        <p>From a historic sailboat to a bench made of sheet metal: projects that people designed with SOMA and shared online. Most of them link to where their maker posted them, with a quote in their own words.</p>
       </section>
 
       <section className="section community" aria-label="Projects">
